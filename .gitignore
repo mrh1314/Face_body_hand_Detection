@@ -1,0 +1,7 @@
+cat > .gitignore <<'EOF'
+models/
+__pycache__/
+.DS_Store
+*.png
+*.jpg
+EOF
